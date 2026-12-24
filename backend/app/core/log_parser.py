@@ -70,7 +70,7 @@ _SERVICE_RE = re.compile(
     r"(?P<action>Stopped|Started|Stopping|Starting)\s+(?P<service>.+)"
 )
 _USERADD_RE = re.compile(
-    r"new user:\s+name=(?P<user>\S+)"
+    r"new user:\s+name=(?P<user>[^\s,]+)"
 )
 
 # FIM (File Integrity Monitoring) format
