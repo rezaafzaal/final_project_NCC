@@ -161,7 +161,8 @@ def _write_rules(tmp_path, rules=None):
 
 
 def _event(**kwargs):
-    defaults = dict(timestamp=datetime.now(), source="auth", raw="test")
+    # Jam 12 siang, supaya aturan ssh_login_outside_hours (jam 0-6) tidak ikut kena
+    defaults = dict(timestamp=datetime(2026, 5, 23, 12, 0, 0), source="auth", raw="test")
     defaults.update(kwargs)
     return LogEvent(**defaults)
 
